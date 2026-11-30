@@ -8,13 +8,13 @@ Compatible with [Agent Skills](https://agentskills.io) (Cursor, Codex, GitHub Co
 
 ## Install
 
-Replace `OWNER/REPO` with this repository once published (e.g. `mayuragarwal/trusted-web-app-shell-skill`).
+Repository: **[mayuragarwal2004/trusted-web-app-shell-skill](https://github.com/mayuragarwal2004/trusted-web-app-shell-skill)**.
 
 ### Cursor — from GitHub (share this repo URL)
 
 1. Open **Customize** in the sidebar.
 2. Choose **Add Marketplace** or **From GitHub Repository**.
-3. Paste: `https://github.com/OWNER/REPO`
+3. Paste: `https://github.com/mayuragarwal2004/trusted-web-app-shell-skill`
 4. Install the **trusted-web-app-shell** plugin (skill loads from `skills/`).
 
 This repo includes [`.cursor-plugin/marketplace.json`](.cursor-plugin/marketplace.json) required for GitHub import.
@@ -25,10 +25,10 @@ Requires [GitHub CLI](https://cli.github.com/) v2.90+.
 
 ```bash
 # Preview first (recommended)
-gh skill preview OWNER/REPO trusted-web-app-shell
+gh skill preview mayuragarwal2004/trusted-web-app-shell-skill trusted-web-app-shell
 
 # Install for Cursor, available in every project
-gh skill install OWNER/REPO trusted-web-app-shell --agent cursor --scope user
+gh skill install mayuragarwal2004/trusted-web-app-shell-skill trusted-web-app-shell --agent cursor --scope user
 ```
 
 Restart Cursor, then find the skill under **Customize → Skills** or type `/trusted-web-app-shell` in Agent chat.
@@ -36,9 +36,9 @@ Restart Cursor, then find the skill under **Customize → Skills** or type `/tru
 ### Manual copy
 
 ```bash
-git clone https://github.com/OWNER/REPO.git
+git clone https://github.com/mayuragarwal2004/trusted-web-app-shell-skill.git
 mkdir -p ~/.cursor/skills
-cp -r REPO/skills/trusted-web-app-shell ~/.cursor/skills/trusted-web-app-shell
+cp -r trusted-web-app-shell-skill/skills/trusted-web-app-shell ~/.cursor/skills/trusted-web-app-shell
 ```
 
 For one project only, use `.cursor/skills/` or `.agents/skills/` instead of `~/.cursor/skills/`.
