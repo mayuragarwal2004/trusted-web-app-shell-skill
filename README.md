@@ -4,44 +4,35 @@ Agent skill for building **trusted web applications**: a React (or Vite) SPA ins
 
 **Default mental model:** one app, one store listing, one web origin. Multi-tenant white-labeling is documented as an optional add-on only.
 
-Compatible with [Agent Skills](https://agentskills.io) (Cursor, Codex, GitHub Copilot, Claude Code, and others).
+Compatible with the [Agent Skills](https://agentskills.io/specification) standard — installable in **Cursor, Codex, GitHub Copilot, Claude Code, Gemini CLI, Cline, OpenCode, Warp**, and [50+ other agents](INSTALL.md#supported-agents-gh---agent) via [`gh skill install`](https://cli.github.com/manual/gh_skill_install).
 
 ## Install
 
-Repository: **[mayuragarwal2004/trusted-web-app-shell-skill](https://github.com/mayuragarwal2004/trusted-web-app-shell-skill)**.
+Repository: **[mayuragarwal2004/trusted-web-app-shell-skill](https://github.com/mayuragarwal2004/trusted-web-app-shell-skill)**
 
-### Cursor — from GitHub (share this repo URL)
+### Quick (pick your IDE / harness)
 
-1. Open **Customize** in the sidebar.
-2. Choose **Add Marketplace** or **From GitHub Repository**.
-3. Paste: `https://github.com/mayuragarwal2004/trusted-web-app-shell-skill`
-4. Install the **trusted-web-app-shell** plugin (skill loads from `skills/`).
-
-This repo includes [`.cursor-plugin/marketplace.json`](.cursor-plugin/marketplace.json) required for GitHub import.
-
-### GitHub CLI — one command
-
-Requires [GitHub CLI](https://cli.github.com/) v2.90+.
+Requires GitHub CLI v2.90+.
 
 ```bash
-# Preview first (recommended)
+# Preview first
 gh skill preview mayuragarwal2004/trusted-web-app-shell-skill trusted-web-app-shell
 
-# Install for Cursor, available in every project
+# Examples — change --agent to match your tool (see INSTALL.md for the full list)
 gh skill install mayuragarwal2004/trusted-web-app-shell-skill trusted-web-app-shell --agent cursor --scope user
+gh skill install mayuragarwal2004/trusted-web-app-shell-skill trusted-web-app-shell --agent codex --scope user
+gh skill install mayuragarwal2004/trusted-web-app-shell-skill trusted-web-app-shell --agent claude-code --scope user
+gh skill install mayuragarwal2004/trusted-web-app-shell-skill trusted-web-app-shell --agent github-copilot --scope user
 ```
 
-Restart Cursor, then find the skill under **Customize → Skills** or type `/trusted-web-app-shell` in Agent chat.
+**Full instructions** (every supported `--agent`, manual copy paths, Cursor marketplace, pin/update): **[INSTALL.md](INSTALL.md)**
 
-### Manual copy
+### Share link
 
-```bash
-git clone https://github.com/mayuragarwal2004/trusted-web-app-shell-skill.git
-mkdir -p ~/.cursor/skills
-cp -r trusted-web-app-shell-skill/skills/trusted-web-app-shell ~/.cursor/skills/trusted-web-app-shell
-```
+Send others:
 
-For one project only, use `.cursor/skills/` or `.agents/skills/` instead of `~/.cursor/skills/`.
+- Repo: `https://github.com/mayuragarwal2004/trusted-web-app-shell-skill`
+- Install doc: `https://github.com/mayuragarwal2004/trusted-web-app-shell-skill/blob/main/INSTALL.md`
 
 ## Contents
 
@@ -50,8 +41,9 @@ For one project only, use `.cursor/skills/` or `.agents/skills/` instead of `~/.
 | `skills/trusted-web-app-shell/SKILL.md` | Main skill (canonical) |
 | `skills/trusted-web-app-shell/reference.md` | Bridge catalog, association files, optional white-label |
 | `plugin/trusted-web-app-shell/` | Cursor plugin bundle (mirrors `skills/`) |
+| `INSTALL.md` | Install matrix for all agents / IDEs |
 
-When editing, update `skills/trusted-web-app-shell/*` then copy into `plugin/.../skills/` if you change both (or run `npm run sync` after adding the script below).
+After editing the skill:
 
 ```bash
 cp skills/trusted-web-app-shell/* plugin/trusted-web-app-shell/skills/trusted-web-app-shell/
