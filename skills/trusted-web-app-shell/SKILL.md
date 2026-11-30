@@ -180,4 +180,4 @@ Rebuild dev client after native dependency or Firebase changes.
 ## Additional resources
 
 - Bridge catalog, association files, backend shapes, white-label add-on: [reference.md](reference.md)
-- Install this skill (Cursor, Codex, Copilot, Claude Code, 50+ agents): [INSTALL.md](https://github.com/mayuragarwal2004/trusted-web-app-shell-skill/blob/main/INSTALL.md)
+- Install (paste into any AI): [INSTALL_PROMPT.md](https://github.com/mayuragarwal2004/trusted-web-app-shell-skill/blob/main/INSTALL_PROMPT.md) — or [INSTALL.md](https://github.com/mayuragarwal2004/trusted-web-app-shell-skill/blob/main/INSTALL.md) for manual/`gh` steps

@@ -27,12 +27,15 @@ gh skill install mayuragarwal2004/trusted-web-app-shell-skill trusted-web-app-sh
 
 **Full instructions** (every supported `--agent`, manual copy paths, Cursor marketplace, pin/update): **[INSTALL.md](INSTALL.md)**
 
+### Easiest for others: paste into their AI
+
+Copy the install prompt from **[INSTALL_PROMPT.md](INSTALL_PROMPT.md)** (or link: `https://github.com/mayuragarwal2004/trusted-web-app-shell-skill/blob/main/INSTALL_PROMPT.md`) and paste it into Cursor, Codex, Claude Code, Copilot, or any agent — it tells the AI to install the skill for them.
+
 ### Share link
 
-Send others:
-
 - Repo: `https://github.com/mayuragarwal2004/trusted-web-app-shell-skill`
-- Install doc: `https://github.com/mayuragarwal2004/trusted-web-app-shell-skill/blob/main/INSTALL.md`
+- Install doc: [INSTALL.md](INSTALL.md)
+- **AI install prompt:** [INSTALL_PROMPT.md](INSTALL_PROMPT.md)
 
 ## Contents
 

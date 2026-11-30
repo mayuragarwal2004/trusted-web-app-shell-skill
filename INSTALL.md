@@ -6,6 +6,10 @@
 
 This skill follows the [Agent Skills](https://agentskills.io/specification) format (`skills/<name>/SKILL.md`).
 
+### Let your AI install it
+
+Open **[INSTALL_PROMPT.md](INSTALL_PROMPT.md)**, copy the prompt block, and paste it into your agent chat (Cursor, Codex, Claude Code, etc.). The agent should run `gh skill install` or copy files for you.
+
 ---
 
 ## Recommended: GitHub CLI (any supported agent)
