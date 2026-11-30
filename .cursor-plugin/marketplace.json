@@ -1,0 +1,19 @@
+{
+  "name": "trusted-web-app-shell",
+  "owner": {
+    "name": "Mayur Agarwal",
+    "email": "mayur.m.agarwal@gmail.com"
+  },
+  "metadata": {
+    "description": "Agent skill for React-in-WebView native shells, bridges, trusted links, and Firebase push",
+    "version": "1.0.0",
+    "pluginRoot": "plugin"
+  },
+  "plugins": [
+    {
+      "name": "trusted-web-app-shell",
+      "source": "trusted-web-app-shell",
+      "description": "Build a trusted web app: SPA inside a native shell with JS bridge, deep links, and FCM"
+    }
+  ]
+}

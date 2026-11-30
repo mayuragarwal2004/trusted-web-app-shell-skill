@@ -1,0 +1,22 @@
+{
+  "name": "trusted-web-app-shell",
+  "displayName": "Trusted Web App Shell",
+  "version": "1.0.0",
+  "description": "Scaffold and implement React SPAs in native WebView shells with bridges, App Links, and Firebase push. Single-app first; white-label optional.",
+  "author": {
+    "name": "Mayur Agarwal",
+    "email": "mayur.m.agarwal@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "expo",
+    "webview",
+    "react-native",
+    "fcm",
+    "app-links",
+    "universal-links",
+    "trusted-web-activity",
+    "agent-skills"
+  ],
+  "skills": "./skills/"
+}
